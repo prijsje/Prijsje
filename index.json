@@ -1,0 +1,88 @@
+{
+ "updated": "2026-12-21T17:17:25+00:00",
+ "stores": {
+  "action": {
+   "name": "Action",
+   "products": 6214
+  },
+  "ah": {
+   "name": "AH",
+   "products": 16173
+  },
+  "aldi": {
+   "name": "ALDI",
+   "products": 0
+  },
+  "dekamarkt": {
+   "name": "DekaMarkt",
+   "products": 10728
+  },
+  "dirk": {
+   "name": "Dirk",
+   "products": 7438
+  },
+  "ekoplaza": {
+   "name": "Ekoplaza",
+   "products": 0
+  },
+  "hoogvliet": {
+   "name": "Hoogvliet",
+   "products": 7410
+  },
+  "jumbo": {
+   "name": "Jumbo",
+   "products": 15443
+  },
+  "lidl": {
+   "name": "Lidl (via boodschaapje.nl)",
+   "products": 23725
+  },
+  "plus": {
+   "name": "PLUS",
+   "products": 16129
+  },
+  "poiesz": {
+   "name": "Poiesz",
+   "products": 1729
+  },
+  "spar": {
+   "name": "SPAR",
+   "products": 7836
+  },
+  "vomar": {
+   "name": "Vomar",
+   "products": 887
+  }
+ },
+ "sources": {
+  "action": {
+   "store": "action",
+   "updated": "2026-12-21T17:17:22+00:00",
+   "products": 6214,
+   "complete": true,
+   "note": "Action Netherlands, in-store range; collected by this project"
+  },
+  "checkjebon": {
+   "url": "https://raw.githubusercontent.com/supermarkt/checkjebon/main/data/supermarkets.json",
+   "fetched": "2026-12-21T17:17:25+00:00",
+   "updated": "2026-12-12T06:08:06Z",
+   "status": "fresh",
+   "repository": "https://github.com/supermarkt/checkjebon",
+   "licence": "MIT License, Copyright (c) 2022 supermarkt (see LICENSE-checkjebon.txt)",
+   "stores": [
+    "ah",
+    "aldi",
+    "dekamarkt",
+    "dirk",
+    "ekoplaza",
+    "hoogvliet",
+    "jumbo",
+    "lidl",
+    "plus",
+    "poiesz",
+    "spar",
+    "vomar"
+   ]
+  }
+ }
+}

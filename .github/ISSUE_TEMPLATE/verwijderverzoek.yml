@@ -1,0 +1,15 @@
+name: Verwijderverzoek
+description: Vraag om de gegevens van jouw winkel uit deze repository te verwijderen.
+title: "Verwijderverzoek: "
+body:
+  - type: input
+    id: winkel
+    attributes:
+      label: Winkel
+      placeholder: bijvoorbeeld Action
+    validations:
+      required: true
+  - type: textarea
+    id: toelichting
+    attributes:
+      label: Toelichting (optioneel)
