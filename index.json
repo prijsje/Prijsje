@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:29:57+00:00",
+ "updated": "2027-01-02T14:06:54+00:00",
  "stores": {
   "action": {
    "name": "Action",
@@ -57,14 +57,14 @@
  "sources": {
   "action": {
    "store": "action",
-   "updated": "2027-01-01T15:29:53+00:00",
+   "updated": "2027-01-02T14:06:50+00:00",
    "products": 5869,
    "complete": true,
    "note": "Action Netherlands, in-store range; collected by this project"
   },
   "checkjebon": {
    "url": "https://raw.githubusercontent.com/supermarkt/checkjebon/main/data/supermarkets.json",
-   "fetched": "2027-01-01T15:29:57+00:00",
+   "fetched": "2027-01-02T14:06:53+00:00",
    "updated": "2026-12-12T06:08:06Z",
    "status": "fresh",
    "repository": "https://github.com/supermarkt/checkjebon",
